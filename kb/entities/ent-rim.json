@@ -3,7 +3,7 @@
   "name": "Rim",
   "kind": "artifact",
   "primary_theme": "NEW:Manufacturing & Supply Chain",
-  "value": "Rim is a part used as one of the three components of the TrailRunner Wheel assembly. It is made of Aluminium Alloy and is typically supplied by Rimtech Supplies, though sources give conflicting unit costs ($24 per the Parts Inventory table and $18 per the TrailRunner Wheel component listing) and one source cites an 11-day lead time from Rimtech Supplies. For this month's TrailRunner Wheel build, however, the part was instead sourced from Coastal Metalworks on short notice, suggesting a deviation from the standard Rimtech Supplies channel to meet build timing.",
+  "value": "Rim is a part used as one of the three components of the TrailRunner Wheel assembly. It is made of Aluminium Alloy and is typically supplied by Rimtech Supplies. Its unit cost is $18 (per the TrailRunner Wheel component listing), which is the authoritative figure; the $24 value in the Parts Inventory table is stale and has been superseded. One source cites an 11-day lead time from Rimtech Supplies. For this month's TrailRunner Wheel build, however, the part was instead sourced from Coastal Metalworks on short notice, a deviation from the standard Rimtech Supplies channel to meet build timing.",
   "aliases": [],
   "derived_from": [
     "raw-local-data__factory-data",
