@@ -1,0 +1,19 @@
+{
+  "from": "ent-final-check",
+  "type": "processes",
+  "to": "ent-trailrunner-wheel",
+  "value": "This month's final check was performed on the TrailRunner Wheel",
+  "keys": [
+    "quality check",
+    "inspection"
+  ],
+  "evidence": [
+    "raw-local-docs__may-memo"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-docs__may-memo"
+  ],
+  "updated": "2026-07-16"
+}

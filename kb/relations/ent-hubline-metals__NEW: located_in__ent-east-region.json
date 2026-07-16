@@ -1,0 +1,19 @@
+{
+  "from": "ent-hubline-metals",
+  "type": "NEW: located_in",
+  "to": "ent-east-region",
+  "value": "Hubline Metals is based in the East region.",
+  "keys": [
+    "location",
+    "sourcing"
+  ],
+  "evidence": [
+    "raw-local-docs__factory-overview"
+  ],
+  "grounding": "sourced",
+  "strength": 10,
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16"
+}

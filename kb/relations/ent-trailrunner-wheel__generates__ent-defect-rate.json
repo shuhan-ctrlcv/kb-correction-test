@@ -1,0 +1,19 @@
+{
+  "from": "ent-trailrunner-wheel",
+  "type": "generates",
+  "to": "ent-defect-rate",
+  "value": "April defect rate of 3.5% was recorded for the TrailRunner Wheel, up from the prior month.",
+  "keys": [
+    "quality",
+    "defect"
+  ],
+  "evidence": [
+    "raw-local-docs__april-report"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-docs__april-report"
+  ],
+  "updated": "2026-07-16"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "ent-hubline-metals",
+  "name": "Hubline Metals",
+  "kind": "actor",
+  "primary_theme": "NEW: Manufacturing & Supply Chain",
+  "value": "Hubline Metals is an external supplier based in the East region that supplies the Hub component to SpokeWorks, typically with a standard lead time of six days. It has also served as an outside supplier providing the Spoke Set for this month's TrailRunner Wheel build, in that instance brought in on short notice. This suggests Hubline Metals functions as a flexible parts supplier capable of both routine, scheduled deliveries and expedited, ad hoc fulfillment when needed.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__factory-overview",
+    "raw-local-docs__may-memo"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

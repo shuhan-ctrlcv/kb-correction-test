@@ -1,0 +1,19 @@
+{
+  "from": "ent-monthly-production",
+  "type": "stores",
+  "to": "ent-march",
+  "value": "The Monthly Production log contains the March row with its Units Produced, Revenue, Cost per Unit, and Reviewed By fields.",
+  "keys": [
+    "logging",
+    "production record"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

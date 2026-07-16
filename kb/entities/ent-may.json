@@ -1,0 +1,13 @@
+{
+  "id": "ent-may",
+  "name": "May",
+  "kind": "concept",
+  "primary_theme": "Reporting & Yield Forecasting",
+  "value": "Month record with conflicting figures across sheets: the Monthly Production log lists Revenue of $53,200 and Cost per Unit of $31.50, while the Parts Inventory sheet's Cost Check table lists Cost per Unit of $29.00 and Revenue Summary table lists Revenue of $48,750.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

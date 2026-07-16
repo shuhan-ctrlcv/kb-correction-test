@@ -1,0 +1,19 @@
+{
+  "from": "ent-spoke-set",
+  "type": "reports",
+  "to": "ent-rimtech-supplies",
+  "value": "The constant's value is \"Rimtech Supplies\", recording it as the supplier on file.",
+  "keys": [
+    "supplier",
+    "metadata"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

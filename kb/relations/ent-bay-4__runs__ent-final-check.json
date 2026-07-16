@@ -1,0 +1,19 @@
+{
+  "from": "ent-bay-4",
+  "type": "runs",
+  "to": "ent-final-check",
+  "value": "The final check ran in Bay 4 this month",
+  "keys": [
+    "facility",
+    "location"
+  ],
+  "evidence": [
+    "raw-local-docs__may-memo"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-docs__may-memo"
+  ],
+  "updated": "2026-07-16"
+}

@@ -1,0 +1,19 @@
+{
+  "from": "ent-final-check",
+  "type": "reports",
+  "to": "ent-facilities-log",
+  "value": "The final check is flagged for entry into the facilities log",
+  "keys": [
+    "logging",
+    "facilities"
+  ],
+  "evidence": [
+    "raw-local-docs__may-memo"
+  ],
+  "grounding": "sourced",
+  "strength": 7,
+  "derived_from": [
+    "raw-local-docs__may-memo"
+  ],
+  "updated": "2026-07-16"
+}

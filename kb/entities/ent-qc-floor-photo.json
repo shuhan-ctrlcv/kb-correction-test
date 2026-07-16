@@ -1,0 +1,13 @@
+{
+  "id": "ent-qc-floor-photo",
+  "name": "QC Floor Photo",
+  "kind": "artifact",
+  "primary_theme": "NEW: Manufacturing QC & Inspection",
+  "value": "An image captured at the Final Check Station this month, labeled \"QC Floor Photo \u2013 Final Check Station\", showing the station name (Bay 2) and the April defect rate (0.8%).",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

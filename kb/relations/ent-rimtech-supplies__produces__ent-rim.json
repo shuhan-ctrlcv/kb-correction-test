@@ -1,0 +1,19 @@
+{
+  "from": "ent-rimtech-supplies",
+  "type": "produces",
+  "to": "ent-rim",
+  "value": "Rimtech Supplies is the supplier of the Rim part.",
+  "keys": [
+    "supply",
+    "sourcing"
+  ],
+  "evidence": [
+    "raw-local-docs__factory-overview"
+  ],
+  "grounding": "sourced",
+  "strength": 10,
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16"
+}

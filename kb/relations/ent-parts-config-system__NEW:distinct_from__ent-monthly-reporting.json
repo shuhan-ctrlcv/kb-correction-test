@@ -1,0 +1,19 @@
+{
+  "from": "ent-parts-config-system",
+  "type": "NEW:distinct_from",
+  "to": "ent-monthly-reporting",
+  "value": "The parts-config system is maintained independently of the monthly reporting process, distinguishing it as a separate source of truth whose discrepancies with reports reflect sync/timing rather than error.",
+  "keys": [
+    "independence",
+    "source-of-truth"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "sourced",
+  "strength": 7,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

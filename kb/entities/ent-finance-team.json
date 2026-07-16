@@ -1,0 +1,15 @@
+{
+  "id": "ent-finance-team",
+  "name": "Finance Team",
+  "kind": "actor",
+  "primary_theme": "Reporting & Yield Forecasting",
+  "value": "The Finance Team is an internal team responsible for reviewing and signing off on production reports, including the SpokeWorks March Report. It served as the designated reviewer for the March entry in the Monthly Production log, and completed its review and sign-off on the March Report on March 28. Its role is one of oversight and approval rather than authorship, ensuring reports are vetted and filed only after finance review.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data",
+    "raw-local-docs__factory-overview",
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

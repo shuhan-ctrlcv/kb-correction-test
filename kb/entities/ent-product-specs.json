@@ -1,0 +1,13 @@
+{
+  "id": "ent-product-specs",
+  "name": "Product Specs",
+  "kind": "artifact",
+  "primary_theme": "NEW:Manufacturing & Supply Chain",
+  "value": "Sub-table nested within Monthly Production that lists product weight specifications, containing the TrailRunner Wheel entry.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

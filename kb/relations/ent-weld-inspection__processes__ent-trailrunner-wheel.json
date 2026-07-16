@@ -1,0 +1,19 @@
+{
+  "from": "ent-weld-inspection",
+  "type": "processes",
+  "to": "ent-trailrunner-wheel",
+  "value": "The weld inspection check is performed on the TrailRunner Wheel to verify no visible cracks.",
+  "keys": [
+    "inspection",
+    "quality check"
+  ],
+  "evidence": [
+    "raw-local-data__qc-specs"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16"
+}

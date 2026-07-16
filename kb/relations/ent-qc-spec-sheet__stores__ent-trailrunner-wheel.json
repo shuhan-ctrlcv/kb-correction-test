@@ -1,0 +1,19 @@
+{
+  "from": "ent-qc-spec-sheet",
+  "type": "stores",
+  "to": "ent-trailrunner-wheel",
+  "value": "The QC spec sheet stores/lists the quality specifications (weight, weld, alignment) that apply to the TrailRunner Wheel.",
+  "keys": [
+    "specification",
+    "QC criteria"
+  ],
+  "evidence": [
+    "raw-local-data__qc-specs"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16"
+}

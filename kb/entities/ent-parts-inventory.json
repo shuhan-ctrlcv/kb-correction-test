@@ -1,0 +1,13 @@
+{
+  "id": "ent-parts-inventory",
+  "name": "Parts Inventory",
+  "kind": "artifact",
+  "primary_theme": "NEW:Manufacturing & Supply Chain",
+  "value": "Inventory table (from the inventory sheet) listing Part, Supplier, Lead Time, and Unit Cost for Rim, Hub, and Spoke Set, plus nested Cost Check, Revenue Summary, and Sign-off Log sub-tables.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

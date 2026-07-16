@@ -1,0 +1,13 @@
+{
+  "id": "ent-april",
+  "name": "April",
+  "kind": "concept",
+  "primary_theme": "Reporting & Yield Forecasting",
+  "value": "Month record in the Monthly Production log showing 1,150 units produced, with no Revenue or Cost per Unit recorded.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

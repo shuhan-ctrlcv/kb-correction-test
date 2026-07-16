@@ -1,0 +1,13 @@
+{
+  "id": "ent-bay-4",
+  "name": "Bay 4",
+  "kind": "system",
+  "primary_theme": "NEW:Manufacturing Operations & Supply Chain",
+  "value": "Facility bay where this month's final check on the TrailRunner Wheel was conducted.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__may-memo"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

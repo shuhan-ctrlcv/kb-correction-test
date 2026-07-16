@@ -1,0 +1,19 @@
+{
+  "from": "ent-finance-team",
+  "type": "NEW:approves",
+  "to": "ent-spokeworks-march-report",
+  "value": "The Finance Team reviewed and signed off on the SpokeWorks March Report on March 28.",
+  "keys": [
+    "review",
+    "approval"
+  ],
+  "evidence": [
+    "raw-local-docs__march-report"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16"
+}

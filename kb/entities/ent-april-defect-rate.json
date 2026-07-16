@@ -1,0 +1,13 @@
+{
+  "id": "ent-april-defect-rate",
+  "name": "April Defect Rate",
+  "kind": "concept",
+  "primary_theme": "NEW: Manufacturing QC & Inspection",
+  "value": "A reported quality metric of 0.8% defect rate for April, recorded on the QC floor photo taken at the Final Check Station.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

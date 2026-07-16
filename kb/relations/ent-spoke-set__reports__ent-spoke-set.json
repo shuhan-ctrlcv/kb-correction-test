@@ -1,0 +1,19 @@
+{
+  "from": "ent-spoke-set",
+  "type": "reports",
+  "to": "ent-spoke-set",
+  "value": "The constant records the supplier value engineering has on file specifically for the Spoke Set component.",
+  "keys": [
+    "supplier",
+    "metadata"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

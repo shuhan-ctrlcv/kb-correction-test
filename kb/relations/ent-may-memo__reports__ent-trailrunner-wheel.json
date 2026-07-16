@@ -1,0 +1,19 @@
+{
+  "from": "ent-may-memo",
+  "type": "reports",
+  "to": "ent-trailrunner-wheel",
+  "value": "The May Memo reports the $51,000 May revenue figure for the TrailRunner Wheel",
+  "keys": [
+    "revenue",
+    "reporting"
+  ],
+  "evidence": [
+    "raw-local-docs__may-memo"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-docs__may-memo"
+  ],
+  "updated": "2026-07-16"
+}

@@ -1,0 +1,19 @@
+{
+  "from": "ent-revenue-summary",
+  "type": "stores",
+  "to": "ent-may",
+  "value": "Revenue Summary records a Revenue of $48,750 for May.",
+  "keys": [
+    "revenue tracking",
+    "monthly record"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

@@ -1,0 +1,19 @@
+{
+  "from": "ent-final-check-station",
+  "type": "runs",
+  "to": "ent-weld-inspection",
+  "value": "The final check station is where the weld inspection is carried out as part of the final check.",
+  "keys": [
+    "station operations",
+    "inspection"
+  ],
+  "evidence": [
+    "raw-local-data__qc-specs"
+  ],
+  "grounding": "inferred",
+  "strength": 6,
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16"
+}

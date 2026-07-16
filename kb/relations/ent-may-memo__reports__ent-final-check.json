@@ -1,0 +1,19 @@
+{
+  "from": "ent-may-memo",
+  "type": "reports",
+  "to": "ent-final-check",
+  "value": "The May Memo includes a reminder flagging this month's final check for the facilities log",
+  "keys": [
+    "reminder",
+    "reporting"
+  ],
+  "evidence": [
+    "raw-local-docs__may-memo"
+  ],
+  "grounding": "sourced",
+  "strength": 7,
+  "derived_from": [
+    "raw-local-docs__may-memo"
+  ],
+  "updated": "2026-07-16"
+}

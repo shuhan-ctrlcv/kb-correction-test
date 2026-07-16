@@ -1,0 +1,17 @@
+{
+  "id": "ent-march",
+  "name": "March",
+  "kind": "concept",
+  "primary_theme": "Reporting & Yield Forecasting",
+  "value": "This is a simple synthesis task with no coding involved, so no skill applies here.\n\nMarch is a monthly production report covering TrailRunner Wheel production and revenue, reviewed and signed off by the Finance Team before filing. Its record in the Monthly Production log lacks recorded Units Produced, Revenue, or Cost per Unit figures. It also appears as \"March Report\" in the Sign-off Log on the Parts Inventory sheet, where it was reviewed by the Production Team. Its sign-off date, April 2, was recorded via the MARCH_REPORT_SIGNOFF_DATE constant in wheel_config.py. Through a separate reporting pipeline, it may reference overlapping entities such as Spoke Set and Spinner Alloys.",
+  "aliases": [
+    "March Report"
+  ],
+  "derived_from": [
+    "raw-local-data__factory-data",
+    "raw-local-docs__factory-overview",
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

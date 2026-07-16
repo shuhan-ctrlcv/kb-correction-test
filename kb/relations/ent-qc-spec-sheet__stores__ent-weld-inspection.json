@@ -1,0 +1,19 @@
+{
+  "from": "ent-qc-spec-sheet",
+  "type": "stores",
+  "to": "ent-weld-inspection",
+  "value": "The spec sheet defines the weld inspection criterion (no visible cracks) as one of its QC checks.",
+  "keys": [
+    "specification",
+    "inspection criteria"
+  ],
+  "evidence": [
+    "raw-local-data__qc-specs"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16"
+}

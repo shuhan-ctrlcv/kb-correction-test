@@ -1,0 +1,19 @@
+{
+  "from": "ent-monthly-production",
+  "type": "stores",
+  "to": "ent-april",
+  "value": "The Monthly Production log contains the April row showing 1,150 units produced.",
+  "keys": [
+    "logging",
+    "production record"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

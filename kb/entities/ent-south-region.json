@@ -1,0 +1,13 @@
+{
+  "id": "ent-south-region",
+  "name": "South Region",
+  "kind": "concept",
+  "primary_theme": "NEW: Manufacturing & Supply Chain",
+  "value": "A geographic region where Rimtech Supplies and Spinner Alloys are based.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

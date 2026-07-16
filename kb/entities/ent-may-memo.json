@@ -1,0 +1,15 @@
+{
+  "id": "ent-may-memo",
+  "name": "May Memo",
+  "kind": "artifact",
+  "primary_theme": "NEW:Manufacturing Operations & Supply Chain",
+  "value": "Monthly memo issued by SpokeWorks ahead of month-end close, reporting May revenue for the TrailRunner Wheel, noting the Spoke Set's supplier, and reminding staff to log this month's final check.",
+  "aliases": [
+    "SpokeWorks May Memo"
+  ],
+  "derived_from": [
+    "raw-local-docs__may-memo"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

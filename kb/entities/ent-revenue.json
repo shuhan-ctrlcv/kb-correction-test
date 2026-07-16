@@ -1,0 +1,13 @@
+{
+  "id": "ent-revenue",
+  "name": "Revenue",
+  "kind": "concept",
+  "primary_theme": "NEW: Manufacturing Operations & Quality Reporting",
+  "value": "Financial metric tracked for the TrailRunner Wheel; recorded at $47,500 for March.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__april-report"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

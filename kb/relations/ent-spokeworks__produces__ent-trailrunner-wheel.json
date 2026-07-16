@@ -1,0 +1,19 @@
+{
+  "from": "ent-spokeworks",
+  "type": "produces",
+  "to": "ent-trailrunner-wheel",
+  "value": "SpokeWorks manufactures the TrailRunner Wheel product line, which generated $42,000 in revenue in March.",
+  "keys": [
+    "production",
+    "revenue"
+  ],
+  "evidence": [
+    "raw-local-docs__march-report"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16"
+}

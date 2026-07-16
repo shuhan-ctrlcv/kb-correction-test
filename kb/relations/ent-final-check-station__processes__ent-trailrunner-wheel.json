@@ -1,0 +1,21 @@
+{
+  "from": "ent-final-check-station",
+  "type": "processes",
+  "to": "ent-trailrunner-wheel",
+  "value": "The final check station performs the final QC check on the TrailRunner Wheel.",
+  "keys": [
+    "final check",
+    "QC station"
+  ],
+  "evidence": [
+    "raw-local-data__qc-specs",
+    "raw-local-docs__april-report"
+  ],
+  "grounding": "sourced",
+  "strength": 7,
+  "derived_from": [
+    "raw-local-data__qc-specs",
+    "raw-local-docs__april-report"
+  ],
+  "updated": "2026-07-16"
+}

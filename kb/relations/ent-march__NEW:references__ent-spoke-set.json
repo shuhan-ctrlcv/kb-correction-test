@@ -1,0 +1,19 @@
+{
+  "from": "ent-march",
+  "type": "NEW:references",
+  "to": "ent-spoke-set",
+  "value": "The March Report, part of the monthly reporting pipeline, may reference the Spoke Set entity that also appears in wheel_config.py, creating potential overlap.",
+  "keys": [
+    "overlap",
+    "discrepancy"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "inferred",
+  "strength": 6,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

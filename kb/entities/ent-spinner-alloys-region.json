@@ -1,0 +1,13 @@
+{
+  "id": "ent-spinner-alloys-region",
+  "name": "SPINNER_ALLOYS_REGION",
+  "kind": "concept",
+  "primary_theme": "Data Storage & Naming Conventions",
+  "value": "A module-level string constant in wheel_config.py set to \"South-West\", recording the region on file for the Spinner Alloys component.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

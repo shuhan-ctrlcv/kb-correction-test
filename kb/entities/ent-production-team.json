@@ -1,0 +1,13 @@
+{
+  "id": "ent-production-team",
+  "name": "Production Team",
+  "kind": "actor",
+  "primary_theme": "Reporting & Yield Forecasting",
+  "value": "Team listed as \"Reviewed By\" for the March Report entry in the Sign-off Log within the Parts Inventory sheet.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

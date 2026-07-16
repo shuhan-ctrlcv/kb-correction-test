@@ -1,0 +1,13 @@
+{
+  "id": "ent-may-report",
+  "name": "May Report",
+  "kind": "artifact",
+  "primary_theme": "NEW: Manufacturing & Supply Chain",
+  "value": "A memo (rather than a full report) covering TrailRunner Wheel production and revenue for May.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

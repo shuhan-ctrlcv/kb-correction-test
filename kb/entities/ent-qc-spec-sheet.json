@@ -1,0 +1,16 @@
+{
+  "id": "ent-qc-spec-sheet",
+  "name": "QC Spec Sheet",
+  "kind": "artifact",
+  "primary_theme": "NEW: Manufacturing QC & Inspection",
+  "value": "Reference document titled \"SpokeWorks QC Specs -- TrailRunner Wheel\" that lists the quality-control specifications (weight, weld inspection criteria, wheel-alignment criteria) used for the TrailRunner Wheel final check.",
+  "aliases": [
+    "QC Spec Table",
+    "quality-control reference sheet"
+  ],
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

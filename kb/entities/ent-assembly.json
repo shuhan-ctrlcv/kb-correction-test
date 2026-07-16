@@ -1,0 +1,13 @@
+{
+  "id": "ent-assembly",
+  "name": "Assembly",
+  "kind": "actor",
+  "primary_theme": "NEW: Manufacturing Operations & Quality Reporting",
+  "value": "Department within SpokeWorks tasked with reviewing the final-check station after the TrailRunner Wheel's defect rate rose.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__april-report"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

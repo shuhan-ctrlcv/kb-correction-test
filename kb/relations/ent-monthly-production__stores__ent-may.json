@@ -1,0 +1,19 @@
+{
+  "from": "ent-monthly-production",
+  "type": "stores",
+  "to": "ent-may",
+  "value": "The Monthly Production log contains the May row showing Revenue of $53,200 and Cost per Unit of $31.50.",
+  "keys": [
+    "logging",
+    "production record"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

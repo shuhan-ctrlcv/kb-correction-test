@@ -1,0 +1,19 @@
+{
+  "from": "ent-product-specs",
+  "type": "stores",
+  "to": "ent-trailrunner-wheel",
+  "value": "Product Specs lists the TrailRunner Wheel with its weight of 1.6 kg.",
+  "keys": [
+    "product spec",
+    "weight"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ent-titanium",
+  "name": "Titanium",
+  "kind": "concept",
+  "primary_theme": "NEW:Manufacturing & Supply Chain",
+  "value": "Material recorded in the parts log as the material used for the Hub this month.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

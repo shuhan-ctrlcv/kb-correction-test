@@ -1,0 +1,14 @@
+{
+  "id": "ent-spokeworks",
+  "name": "SpokeWorks",
+  "kind": "actor",
+  "primary_theme": "NEW: Manufacturing QC & Inspection",
+  "value": "SpokeWorks is a company involved in the production of the TrailRunner Wheel, serving two distinct roles: it manufactures the TrailRunner Wheel and also issues and maintains the QC reference sheet that defines the specs and inspection criteria used in the final check process for the product. As the manufacturer, SpokeWorks issued a March report detailing the wheel's production status, revenue, and sourcing for that month. Its dual role as both producer and quality-standards authority suggests it oversees the TrailRunner Wheel from manufacturing through quality assurance.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__qc-specs",
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

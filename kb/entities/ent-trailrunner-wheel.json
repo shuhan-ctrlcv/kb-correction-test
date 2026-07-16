@@ -1,0 +1,19 @@
+{
+  "id": "ent-trailrunner-wheel",
+  "name": "TrailRunner Wheel",
+  "kind": "artifact",
+  "primary_theme": "NEW:Manufacturing & Supply Chain",
+  "value": "TrailRunner Wheel is a wheeled product manufactured by SpokeWorks \u2014 the company's only product \u2014 assembled from a Rim, a Hub, and a Spoke Set (with the Spoke Set sourced from Hubline Metals in at least one build). Reported weight is inconsistent across sources: 1.4 kg per the SpokeWorks spec sheet, 1.6 kg in the Product Specs sub-table, and a 1.9 kg target on the QC spec sheet. It is the subject of SpokeWorks' monthly production and revenue tracking, with figures including March revenue reported as both $47,500 and $42,000, May revenue of $51,000, April production of 1,200 units, and an April defect rate of 3.5% (up from the prior month), though production in at least one month ran without major incident. Quality control requires it to pass weld inspection (no visible cracks), a wheel-alignment check (lateral runout \u22640.5 mm), and in one instance a final check performed in Bay 4. Engineering parts-configuration notes for the product (in wheel_config.py) also track supplier data for its Spoke Set and region data for a Spinner Alloys component.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data",
+    "raw-local-data__qc-specs",
+    "raw-local-docs__april-report",
+    "raw-local-docs__factory-overview",
+    "raw-local-docs__march-report",
+    "raw-local-docs__may-memo",
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

@@ -1,0 +1,19 @@
+{
+  "from": "ent-wheel-alignment-check",
+  "type": "processes",
+  "to": "ent-trailrunner-wheel",
+  "value": "The wheel-alignment check is performed on the TrailRunner Wheel to verify lateral runout is within spec.",
+  "keys": [
+    "inspection",
+    "quality check"
+  ],
+  "evidence": [
+    "raw-local-data__qc-specs"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16"
+}

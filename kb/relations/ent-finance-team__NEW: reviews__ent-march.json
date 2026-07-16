@@ -1,0 +1,19 @@
+{
+  "from": "ent-finance-team",
+  "type": "NEW: reviews",
+  "to": "ent-march",
+  "value": "The Finance Team reviews and signs off the March Report before it is filed.",
+  "keys": [
+    "review",
+    "sign-off"
+  ],
+  "evidence": [
+    "raw-local-docs__factory-overview"
+  ],
+  "grounding": "sourced",
+  "strength": 10,
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16"
+}

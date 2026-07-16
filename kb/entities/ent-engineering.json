@@ -1,0 +1,13 @@
+{
+  "id": "ent-engineering",
+  "name": "Engineering",
+  "kind": "actor",
+  "primary_theme": "Data Storage & Naming Conventions",
+  "value": "The team that maintains the parts-config system independently of the monthly reporting process, keeping supplier, region, and sign-off data (as reflected in wheel_config.py) in sync as a source of truth distinct from the reporting pipeline.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

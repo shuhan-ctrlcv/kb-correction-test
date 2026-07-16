@@ -1,0 +1,13 @@
+{
+  "id": "ent-april-report",
+  "name": "April Report",
+  "kind": "artifact",
+  "primary_theme": "NEW: Manufacturing & Supply Chain",
+  "value": "A monthly report on TrailRunner Wheel production and revenue for April.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

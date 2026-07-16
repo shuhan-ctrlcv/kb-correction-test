@@ -1,0 +1,19 @@
+{
+  "from": "ent-hub",
+  "type": "NEW:composed_of",
+  "to": "ent-titanium",
+  "value": "The Hub's material is recorded as Titanium in the report's parts log.",
+  "keys": [
+    "material",
+    "composition"
+  ],
+  "evidence": [
+    "raw-local-docs__march-report"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16"
+}

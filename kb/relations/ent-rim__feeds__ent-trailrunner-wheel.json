@@ -1,0 +1,19 @@
+{
+  "from": "ent-rim",
+  "type": "feeds",
+  "to": "ent-trailrunner-wheel",
+  "value": "The Rim is one of the three components assembled into the TrailRunner Wheel.",
+  "keys": [
+    "assembly",
+    "component"
+  ],
+  "evidence": [
+    "raw-local-docs__factory-overview"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16"
+}

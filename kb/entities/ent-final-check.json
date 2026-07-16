@@ -1,0 +1,15 @@
+{
+  "id": "ent-final-check",
+  "name": "Final Check",
+  "kind": "process",
+  "primary_theme": "NEW:Manufacturing Operations & Supply Chain",
+  "value": "Quality-assurance step performed on the TrailRunner Wheel this month; ran in Bay 4 and is flagged for entry in the facilities log.",
+  "aliases": [
+    "the wheel's final check"
+  ],
+  "derived_from": [
+    "raw-local-docs__may-memo"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

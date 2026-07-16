@@ -1,0 +1,19 @@
+{
+  "from": "ent-defect-rate",
+  "type": "triggers",
+  "to": "ent-assembly",
+  "value": "The rising defect rate triggered the request for Assembly to review the final-check station.",
+  "keys": [
+    "quality",
+    "escalation"
+  ],
+  "evidence": [
+    "raw-local-docs__april-report"
+  ],
+  "grounding": "sourced",
+  "strength": 7,
+  "derived_from": [
+    "raw-local-docs__april-report"
+  ],
+  "updated": "2026-07-16"
+}

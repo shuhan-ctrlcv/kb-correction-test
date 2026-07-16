@@ -1,0 +1,19 @@
+{
+  "from": "ent-sign-off-log",
+  "type": "stores",
+  "to": "ent-march",
+  "value": "Sign-off Log records the \"March Report\" entry as reviewed by Production Team.",
+  "keys": [
+    "sign-off",
+    "review record"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

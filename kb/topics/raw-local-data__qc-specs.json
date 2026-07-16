@@ -1,0 +1,13 @@
+{
+  "topic_id": "raw-local-data__qc-specs",
+  "topic_title": "raw-local-data__qc-specs",
+  "short_summary": "raw-document ingestion stub",
+  "source_refs": [
+    {
+      "type": "local",
+      "path": "/media/nine/HD_2/shuhan/knowledge-base/pedalworks-test/contradiction-corpus/corpus/data/qc-specs.pdf",
+      "title": "qc-specs.pdf",
+      "url": "file:///media/nine/HD_2/shuhan/knowledge-base/pedalworks-test/contradiction-corpus/corpus/data/qc-specs.pdf"
+    }
+  ]
+}

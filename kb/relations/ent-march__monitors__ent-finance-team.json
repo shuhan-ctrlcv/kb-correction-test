@@ -1,0 +1,19 @@
+{
+  "from": "ent-march",
+  "type": "monitors",
+  "to": "ent-finance-team",
+  "value": "The March row in Monthly Production lists Finance Team as the Reviewed By party.",
+  "keys": [
+    "review",
+    "sign-off"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

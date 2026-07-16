@@ -1,0 +1,13 @@
+{
+  "id": "ent-defect-rate",
+  "name": "Defect Rate",
+  "kind": "concept",
+  "primary_theme": "NEW: Manufacturing Operations & Quality Reporting",
+  "value": "Quality metric tracked for the TrailRunner Wheel; measured at 3.5% in April, an increase from the prior month.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__april-report"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

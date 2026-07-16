@@ -1,0 +1,13 @@
+{
+  "id": "ent-march-report-signoff-date",
+  "name": "MARCH_REPORT_SIGNOFF_DATE",
+  "kind": "concept",
+  "primary_theme": "Reporting & Yield Forecasting",
+  "value": "A module-level string constant in wheel_config.py set to \"April 2\", logging when the March Report sign-off was recorded in the parts-config system.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

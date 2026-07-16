@@ -1,0 +1,19 @@
+{
+  "from": "ent-assembly",
+  "type": "monitors",
+  "to": "ent-final-check-station",
+  "value": "Assembly was asked to review the final-check station in response to quality concerns.",
+  "keys": [
+    "quality control",
+    "review"
+  ],
+  "evidence": [
+    "raw-local-docs__april-report"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-docs__april-report"
+  ],
+  "updated": "2026-07-16"
+}

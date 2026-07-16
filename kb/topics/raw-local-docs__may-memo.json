@@ -1,0 +1,13 @@
+{
+  "topic_id": "raw-local-docs__may-memo",
+  "topic_title": "raw-local-docs__may-memo",
+  "short_summary": "raw-document ingestion stub",
+  "source_refs": [
+    {
+      "type": "local",
+      "path": "/media/nine/HD_2/shuhan/knowledge-base/pedalworks-test/contradiction-corpus/corpus/docs/may-memo.md",
+      "title": "may-memo.md",
+      "url": "file:///media/nine/HD_2/shuhan/knowledge-base/pedalworks-test/contradiction-corpus/corpus/docs/may-memo.md"
+    }
+  ]
+}

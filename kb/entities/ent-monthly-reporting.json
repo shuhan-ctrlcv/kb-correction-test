@@ -1,0 +1,14 @@
+{
+  "id": "ent-monthly-reporting",
+  "name": "Monthly Reporting",
+  "kind": "process",
+  "primary_theme": "NEW: Manufacturing & Supply Chain",
+  "value": "Monthly Reporting is SpokeWorks' recurring process for compiling production and revenue figures for the TrailRunner Wheel, having produced the March, April, and May reports. It operates as a distinct pipeline from the parts-config system (wheel_config.py) and its sync process, which are maintained independently. The two processes can share overlapping entities \u2014 such as Spoke Set, Spinner Alloys, and the March Report \u2014 since both may reference the same underlying data. Any discrepancies between the two are attributed to sync/timing differences rather than errors in either process.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__factory-overview",
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

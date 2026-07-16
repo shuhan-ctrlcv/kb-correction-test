@@ -1,0 +1,13 @@
+{
+  "topic_id": "raw-local-src__wheel-config",
+  "topic_title": "raw-local-src__wheel-config",
+  "short_summary": "raw-document ingestion stub",
+  "source_refs": [
+    {
+      "type": "local",
+      "path": "/media/nine/HD_2/shuhan/knowledge-base/pedalworks-test/contradiction-corpus/corpus/src/wheel_config.py",
+      "title": "wheel_config.py",
+      "url": "file:///media/nine/HD_2/shuhan/knowledge-base/pedalworks-test/contradiction-corpus/corpus/src/wheel_config.py"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "from": "ent-spinner-alloys-region",
+  "type": "reports",
+  "to": "ent-spinner-alloys",
+  "value": "The constant records the region value engineering has on file specifically for the Spinner Alloys component.",
+  "keys": [
+    "region",
+    "metadata"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

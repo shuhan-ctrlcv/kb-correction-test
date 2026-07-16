@@ -1,0 +1,13 @@
+{
+  "id": "ent-production-volume",
+  "name": "Production Volume",
+  "kind": "concept",
+  "primary_theme": "NEW: Manufacturing Operations & Quality Reporting",
+  "value": "Units-produced metric for the TrailRunner Wheel; recorded at 1,200 units for April.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__april-report"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

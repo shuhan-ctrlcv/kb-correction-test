@@ -1,0 +1,16 @@
+{
+  "id": "ent-spoke-set",
+  "name": "Spoke Set",
+  "kind": "artifact",
+  "primary_theme": "NEW:Manufacturing & Supply Chain",
+  "value": "Spoke Set is a component part of the TrailRunner Wheel product, constructed from Stainless Steel with a unit cost of $9. Its supplier attribution is inconsistent across records: the Parts Inventory table names Spinner Alloys (with an 8-day lead time), a monthly build note cites Hubline Metals as having been used \"on short notice,\" and the engineering codebase (wheel_config.py, via the SPOKE_SET_SUPPLIER constant) designates Rimtech Supplies as the supplier on file. This conflict is understood to stem from a sync/timing gap between the codebase configuration and monthly operational reports rather than a genuine data error, with Rimtech Supplies representing engineering's authoritative record while Spinner Alloys and Hubline Metals reflect inventory and ad hoc sourcing activity respectively.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data",
+    "raw-local-docs__factory-overview",
+    "raw-local-docs__may-memo",
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

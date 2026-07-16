@@ -1,0 +1,13 @@
+{
+  "id": "ent-wheel-alignment-check",
+  "name": "Wheel-Alignment Check",
+  "kind": "process",
+  "primary_theme": "NEW: Manufacturing QC & Inspection",
+  "value": "A QC check listed in the spec sheet requiring the TrailRunner Wheel's lateral runout to be less than or equal to 0.5 mm.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

@@ -1,0 +1,19 @@
+{
+  "from": "ent-south-west",
+  "type": "NEW:region_of",
+  "to": "ent-spinner-alloys",
+  "value": "South-West is the region recorded on file for the Spinner Alloys component.",
+  "keys": [
+    "region",
+    "component"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "sourced",
+  "strength": 7,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

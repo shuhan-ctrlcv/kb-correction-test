@@ -1,0 +1,13 @@
+{
+  "id": "ent-monthly-production",
+  "name": "Monthly Production",
+  "kind": "artifact",
+  "primary_theme": "Reporting & Yield Forecasting",
+  "value": "A production log table (from the production_log sheet) tracking Units Produced, Revenue, Cost per Unit, and Reviewed By across months March, April, and May; also contains nested Product Specs and Supplier Lead Times sub-tables.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

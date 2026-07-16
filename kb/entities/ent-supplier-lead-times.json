@@ -1,0 +1,13 @@
+{
+  "id": "ent-supplier-lead-times",
+  "name": "Supplier Lead Times",
+  "kind": "artifact",
+  "primary_theme": "NEW:Manufacturing & Supply Chain",
+  "value": "Sub-table nested within Monthly Production listing supplier lead times, containing the Rimtech Supplies entry with a 9-day lead time.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

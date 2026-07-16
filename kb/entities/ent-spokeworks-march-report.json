@@ -1,0 +1,13 @@
+{
+  "id": "ent-spokeworks-march-report",
+  "name": "SpokeWorks March Report",
+  "kind": "artifact",
+  "primary_theme": "NEW:Financial Reporting",
+  "value": "The monthly report from SpokeWorks covering TrailRunner Wheel revenue, production status, sourcing notes, and the parts log (including Hub material); reviewed and signed off by the Finance Team on March 28.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

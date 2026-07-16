@@ -1,0 +1,15 @@
+{
+  "id": "ent-parts-config-system",
+  "name": "Parts-Config System",
+  "kind": "system",
+  "primary_theme": "Data Storage & Naming Conventions",
+  "value": "A separate system that engineering maintains independently of the monthly reporting process. Wheel_config.py is synced from it, and its docstring and inline comments emphasize this system as the engineering-maintained source of truth for supplier, region, and sign-off values.",
+  "aliases": [
+    "parts-config system"
+  ],
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

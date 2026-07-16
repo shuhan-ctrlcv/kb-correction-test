@@ -1,0 +1,16 @@
+{
+  "id": "ent-final-check-station",
+  "name": "Final Check Station",
+  "kind": "system",
+  "primary_theme": "NEW: Manufacturing QC & Inspection",
+  "value": "The Final Check Station, also known as Bay 2, is the physical quality-control station within the production line where TrailRunner Wheel units undergo final inspection before completion. It serves as the source of the floor photo documenting the check process, as well as the monthly defect rate data for these units. The station has recently been flagged for review due to rising defects, indicating an emerging quality issue at this stage of the production line.",
+  "aliases": [
+    "Bay 2"
+  ],
+  "derived_from": [
+    "raw-local-data__qc-specs",
+    "raw-local-docs__april-report"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

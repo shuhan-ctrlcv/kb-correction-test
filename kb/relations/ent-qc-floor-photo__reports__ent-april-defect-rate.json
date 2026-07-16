@@ -1,0 +1,19 @@
+{
+  "from": "ent-qc-floor-photo",
+  "type": "reports",
+  "to": "ent-april-defect-rate",
+  "value": "The floor photo displays the April defect rate (0.8%) as recorded at the station.",
+  "keys": [
+    "metric reporting",
+    "defect tracking"
+  ],
+  "evidence": [
+    "raw-local-data__qc-specs"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16"
+}

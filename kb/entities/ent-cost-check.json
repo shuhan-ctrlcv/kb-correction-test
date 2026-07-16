@@ -1,0 +1,13 @@
+{
+  "id": "ent-cost-check",
+  "name": "Cost Check",
+  "kind": "artifact",
+  "primary_theme": "Reporting & Yield Forecasting",
+  "value": "Sub-table nested within Parts Inventory recording Cost per Unit by Month; lists May at $29.00.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

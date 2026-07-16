@@ -1,0 +1,19 @@
+{
+  "from": "ent-supplier-lead-times",
+  "type": "stores",
+  "to": "ent-rimtech-supplies",
+  "value": "Supplier Lead Times lists Rimtech Supplies with a 9-day lead time.",
+  "keys": [
+    "lead time",
+    "supplier"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

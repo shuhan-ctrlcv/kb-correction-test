@@ -1,0 +1,13 @@
+{
+  "id": "ent-sign-off-log",
+  "name": "Sign-off Log",
+  "kind": "artifact",
+  "primary_theme": "Reporting & Yield Forecasting",
+  "value": "Sub-table nested within Parts Inventory recording which team reviewed each report; lists the March Report as reviewed by Production Team.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

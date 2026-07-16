@@ -1,0 +1,19 @@
+{
+  "from": "ent-spinner-alloys",
+  "type": "produces",
+  "to": "ent-spoke-set",
+  "value": "Spinner Alloys is the supplier of the Spoke Set part.",
+  "keys": [
+    "supply",
+    "sourcing"
+  ],
+  "evidence": [
+    "raw-local-docs__factory-overview"
+  ],
+  "grounding": "sourced",
+  "strength": 10,
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16"
+}

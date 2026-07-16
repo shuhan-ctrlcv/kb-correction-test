@@ -1,0 +1,19 @@
+{
+  "from": "ent-spinner-alloys-region",
+  "type": "reports",
+  "to": "ent-south-west",
+  "value": "The constant's value is \"South-West\", recording it as the region on file.",
+  "keys": [
+    "region",
+    "metadata"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

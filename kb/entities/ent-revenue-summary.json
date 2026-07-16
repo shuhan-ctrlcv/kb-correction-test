@@ -1,0 +1,13 @@
+{
+  "id": "ent-revenue-summary",
+  "name": "Revenue Summary",
+  "kind": "artifact",
+  "primary_theme": "Reporting & Yield Forecasting",
+  "value": "Sub-table nested within Parts Inventory recording Revenue by Month; lists May at $48,750.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

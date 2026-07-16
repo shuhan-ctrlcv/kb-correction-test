@@ -1,0 +1,19 @@
+{
+  "from": "ent-rimtech-supplies",
+  "type": "NEW:supplies",
+  "to": "ent-spoke-set",
+  "value": "Rimtech Supplies is the supplier engineering has on file for the Spoke Set component.",
+  "keys": [
+    "supply chain",
+    "component"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

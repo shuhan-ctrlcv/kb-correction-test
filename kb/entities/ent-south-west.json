@@ -1,0 +1,13 @@
+{
+  "id": "ent-south-west",
+  "name": "South-West",
+  "kind": "concept",
+  "primary_theme": "Data Storage & Naming Conventions",
+  "value": "The region recorded on file for the Spinner Alloys component, stored as the value of the SPINNER_ALLOYS_REGION constant in wheel_config.py.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

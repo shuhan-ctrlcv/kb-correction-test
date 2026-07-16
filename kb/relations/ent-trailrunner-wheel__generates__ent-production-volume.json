@@ -1,0 +1,19 @@
+{
+  "from": "ent-trailrunner-wheel",
+  "type": "generates",
+  "to": "ent-production-volume",
+  "value": "April production volume of 1,200 units was recorded for the TrailRunner Wheel.",
+  "keys": [
+    "production",
+    "metric"
+  ],
+  "evidence": [
+    "raw-local-docs__april-report"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-docs__april-report"
+  ],
+  "updated": "2026-07-16"
+}

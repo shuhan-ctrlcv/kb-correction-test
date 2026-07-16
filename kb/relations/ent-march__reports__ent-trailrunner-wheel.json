@@ -1,0 +1,19 @@
+{
+  "from": "ent-march",
+  "type": "reports",
+  "to": "ent-trailrunner-wheel",
+  "value": "The March Report documents production and revenue figures for the TrailRunner Wheel.",
+  "keys": [
+    "reporting",
+    "production"
+  ],
+  "evidence": [
+    "raw-local-docs__factory-overview"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ent-weld-inspection",
+  "name": "Weld Inspection",
+  "kind": "process",
+  "primary_theme": "NEW: Manufacturing QC & Inspection",
+  "value": "A QC check listed in the spec sheet requiring that the TrailRunner Wheel show no visible cracks in its welds.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

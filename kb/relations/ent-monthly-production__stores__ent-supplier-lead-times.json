@@ -1,0 +1,19 @@
+{
+  "from": "ent-monthly-production",
+  "type": "stores",
+  "to": "ent-supplier-lead-times",
+  "value": "Supplier Lead Times is nested within the Monthly Production sheet as a sub-table.",
+  "keys": [
+    "nested table",
+    "lead time"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 7,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

@@ -1,0 +1,19 @@
+{
+  "from": "ent-coastal-metalworks",
+  "type": "NEW:supplies",
+  "to": "ent-rim",
+  "value": "Coastal Metalworks supplied the Rim used in this month's build, brought in on short notice.",
+  "keys": [
+    "sourcing",
+    "supply"
+  ],
+  "evidence": [
+    "raw-local-docs__march-report"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16"
+}

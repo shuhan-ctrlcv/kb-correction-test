@@ -1,0 +1,18 @@
+{
+  "from": "ent-spokeworks",
+  "type": "produces",
+  "to": "ent-spokeworks-march-report",
+  "value": "SpokeWorks issued the March Report documenting its production, revenue, and sourcing for the month.",
+  "keys": [
+    "reporting"
+  ],
+  "evidence": [
+    "raw-local-docs__march-report"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16"
+}

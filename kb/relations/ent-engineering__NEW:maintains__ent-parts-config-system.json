@@ -1,0 +1,19 @@
+{
+  "from": "ent-engineering",
+  "type": "NEW:maintains",
+  "to": "ent-parts-config-system",
+  "value": "Engineering maintains the parts-config system independently of the monthly reporting process.",
+  "keys": [
+    "ownership",
+    "maintenance"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

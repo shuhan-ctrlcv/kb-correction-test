@@ -1,0 +1,13 @@
+{
+  "id": "ent-east-region",
+  "name": "East Region",
+  "kind": "concept",
+  "primary_theme": "NEW: Manufacturing & Supply Chain",
+  "value": "A geographic region where Hubline Metals is based.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

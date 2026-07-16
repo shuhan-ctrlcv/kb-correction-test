@@ -1,0 +1,15 @@
+{
+  "id": "ent-rimtech-supplies",
+  "name": "Rimtech Supplies",
+  "kind": "actor",
+  "primary_theme": "NEW:Manufacturing & Supply Chain",
+  "value": "Rimtech Supplies is a supplier based in the South region that provides the Rim part, with a standard lead time reported as 9 days (Supplier Lead Times) and 11 days with a $24 unit cost (Parts Inventory). It supplies the Rim to SpokeWorks. It is also recorded in wheel_config.py as the value of the SPOKE_SET_SUPPLIER constant, indicating engineering has it on file as the supplier for the Spoke Set component as well.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-data__factory-data",
+    "raw-local-docs__factory-overview",
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

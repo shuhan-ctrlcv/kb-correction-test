@@ -1,0 +1,19 @@
+{
+  "from": "ent-march-report-signoff-date",
+  "type": "reports",
+  "to": "ent-march",
+  "value": "The constant records when the March Report's sign-off was recorded in the parts-config system.",
+  "keys": [
+    "sign-off",
+    "metadata"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

@@ -1,0 +1,13 @@
+{
+  "topic_id": "raw-local-docs__april-report",
+  "topic_title": "raw-local-docs__april-report",
+  "short_summary": "raw-document ingestion stub",
+  "source_refs": [
+    {
+      "type": "local",
+      "path": "/media/nine/HD_2/shuhan/knowledge-base/pedalworks-test/contradiction-corpus/corpus/docs/april-report.md",
+      "title": "april-report.md",
+      "url": "file:///media/nine/HD_2/shuhan/knowledge-base/pedalworks-test/contradiction-corpus/corpus/docs/april-report.md"
+    }
+  ]
+}

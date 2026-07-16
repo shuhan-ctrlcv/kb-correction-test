@@ -1,0 +1,19 @@
+{
+  "from": "ent-spinner-alloys",
+  "type": "NEW:part_of",
+  "to": "ent-trailrunner-wheel",
+  "value": "Spinner Alloys is a component of the TrailRunner Wheel product.",
+  "keys": [
+    "component",
+    "product"
+  ],
+  "evidence": [
+    "raw-local-src__wheel-config"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-src__wheel-config"
+  ],
+  "updated": "2026-07-16"
+}

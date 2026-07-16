@@ -1,0 +1,19 @@
+{
+  "from": "ent-spinner-alloys",
+  "type": "NEW:supplies",
+  "to": "ent-hub",
+  "value": "Spinner Alloys is listed as the supplier of the Hub part in the Parts Inventory table.",
+  "keys": [
+    "supply chain",
+    "sourcing"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

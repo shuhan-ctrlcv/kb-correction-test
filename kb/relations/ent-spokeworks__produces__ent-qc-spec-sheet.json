@@ -1,0 +1,19 @@
+{
+  "from": "ent-spokeworks",
+  "type": "produces",
+  "to": "ent-qc-spec-sheet",
+  "value": "SpokeWorks authored/issues the QC spec sheet as its quality-control reference for the TrailRunner Wheel.",
+  "keys": [
+    "documentation",
+    "QC ownership"
+  ],
+  "evidence": [
+    "raw-local-data__qc-specs"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-data__qc-specs"
+  ],
+  "updated": "2026-07-16"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "ent-coastal-metalworks",
+  "name": "Coastal Metalworks",
+  "kind": "actor",
+  "primary_theme": "NEW:Manufacturing & Supply Chain",
+  "value": "External supplier that provided the Rim for this month's TrailRunner Wheel build, brought in on short notice.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

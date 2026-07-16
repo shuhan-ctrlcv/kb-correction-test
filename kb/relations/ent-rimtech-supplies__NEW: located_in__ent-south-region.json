@@ -1,0 +1,19 @@
+{
+  "from": "ent-rimtech-supplies",
+  "type": "NEW: located_in",
+  "to": "ent-south-region",
+  "value": "Rimtech Supplies is based in the South region.",
+  "keys": [
+    "location",
+    "sourcing"
+  ],
+  "evidence": [
+    "raw-local-docs__factory-overview"
+  ],
+  "grounding": "sourced",
+  "strength": 10,
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16"
+}

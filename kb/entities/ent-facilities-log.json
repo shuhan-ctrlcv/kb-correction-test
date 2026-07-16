@@ -1,0 +1,13 @@
+{
+  "id": "ent-facilities-log",
+  "name": "Facilities Log",
+  "kind": "artifact",
+  "primary_theme": "NEW:Manufacturing Operations & Supply Chain",
+  "value": "Log maintained by facilities where this month's final check should be flagged/recorded.",
+  "aliases": [],
+  "derived_from": [
+    "raw-local-docs__may-memo"
+  ],
+  "updated": "2026-07-16",
+  "pending_raw": ""
+}

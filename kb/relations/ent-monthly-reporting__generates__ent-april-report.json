@@ -1,0 +1,19 @@
+{
+  "from": "ent-monthly-reporting",
+  "type": "generates",
+  "to": "ent-april-report",
+  "value": "The monthly reporting process produces the April Report.",
+  "keys": [
+    "reporting",
+    "process"
+  ],
+  "evidence": [
+    "raw-local-docs__factory-overview"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-docs__factory-overview"
+  ],
+  "updated": "2026-07-16"
+}

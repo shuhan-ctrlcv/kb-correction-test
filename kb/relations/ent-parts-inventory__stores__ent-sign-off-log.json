@@ -1,0 +1,19 @@
+{
+  "from": "ent-parts-inventory",
+  "type": "stores",
+  "to": "ent-sign-off-log",
+  "value": "Sign-off Log is nested within the Parts Inventory sheet as a sub-table.",
+  "keys": [
+    "nested table",
+    "sign-off"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 7,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

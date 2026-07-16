@@ -1,0 +1,13 @@
+{
+  "topic_id": "raw-local-data__factory-data",
+  "topic_title": "raw-local-data__factory-data",
+  "short_summary": "raw-document ingestion stub",
+  "source_refs": [
+    {
+      "type": "local",
+      "path": "/media/nine/HD_2/shuhan/knowledge-base/pedalworks-test/contradiction-corpus/corpus/data/factory-data.xlsx",
+      "title": "factory-data.xlsx",
+      "url": "file:///media/nine/HD_2/shuhan/knowledge-base/pedalworks-test/contradiction-corpus/corpus/data/factory-data.xlsx"
+    }
+  ]
+}

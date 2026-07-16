@@ -1,0 +1,19 @@
+{
+  "from": "ent-parts-inventory",
+  "type": "stores",
+  "to": "ent-spoke-set",
+  "value": "Parts Inventory lists the Spoke Set part with its supplier, lead time, and unit cost.",
+  "keys": [
+    "inventory",
+    "part record"
+  ],
+  "evidence": [
+    "raw-local-data__factory-data"
+  ],
+  "grounding": "sourced",
+  "strength": 9,
+  "derived_from": [
+    "raw-local-data__factory-data"
+  ],
+  "updated": "2026-07-16"
+}

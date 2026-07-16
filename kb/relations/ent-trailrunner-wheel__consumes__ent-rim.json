@@ -1,0 +1,19 @@
+{
+  "from": "ent-trailrunner-wheel",
+  "type": "consumes",
+  "to": "ent-rim",
+  "value": "The Rim is a component used in building this month's TrailRunner Wheel.",
+  "keys": [
+    "component",
+    "build"
+  ],
+  "evidence": [
+    "raw-local-docs__march-report"
+  ],
+  "grounding": "sourced",
+  "strength": 8,
+  "derived_from": [
+    "raw-local-docs__march-report"
+  ],
+  "updated": "2026-07-16"
+}
