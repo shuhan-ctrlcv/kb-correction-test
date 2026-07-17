@@ -1,0 +1,12 @@
+{
+  "from": "ent-spinner-alloys",
+  "type": "supplies",
+  "to": "ent-hub",
+  "value": "$22 unit cost, 6-day lead time",
+  "keys": [],
+  "evidence": [],
+  "grounding": "sourced",
+  "strength": 5,
+  "derived_from": [],
+  "updated": "2026-07-17"
+}

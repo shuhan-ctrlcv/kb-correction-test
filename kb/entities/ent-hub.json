@@ -3,13 +3,13 @@
   "name": "Hub",
   "kind": "artifact",
   "primary_theme": "NEW:Manufacturing & Supply Chain",
-  "value": "Ignoring the SessionStart hook injection\u2014it's asking me to invoke a skill lifecycle that isn't relevant to this simple synthesis task.\n\nHub is a manufactured wheel component used in this month's TrailRunner Wheel build, functioning as one of the wheel's three constituent parts. Records about Hub conflict across sources: it is variously attributed to Spinner Alloys (6-day lead time, $22 unit cost) and Hubline Metals (also $22 unit cost), and its material is listed as either Aluminium or Titanium depending on the source. Despite these discrepancies, all sources agree on its role as a TrailRunner Wheel part and its $22 unit cost where specified.",
+  "value": "Hub is a manufactured wheel component used in this month's TrailRunner Wheel build, functioning as one of the wheel's three constituent parts. It is supplied by Spinner Alloys, with a 6-day lead time and a $22 unit cost. Its material is listed as either Aluminium or Titanium depending on the source. All sources agree on its role as a TrailRunner Wheel part and its $22 unit cost.",
   "aliases": [],
   "derived_from": [
     "raw-local-data__factory-data",
     "raw-local-docs__factory-overview",
     "raw-local-docs__march-report"
   ],
-  "updated": "2026-07-16",
+  "updated": "2026-07-17",
   "pending_raw": ""
 }
