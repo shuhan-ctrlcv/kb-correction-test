@@ -1,1 +1,5 @@
+# Derived / local artifacts -- rebuilt on demand, never source of truth.
 kb/.index_cache/
+kb/.portal/
+kb/.ingest_done
+kb/.corrections/
